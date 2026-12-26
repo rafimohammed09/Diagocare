@@ -1,0 +1,6 @@
+{
+  "name": "DIAGOCARE",
+  "description": "Online Diagnostic Laboratory Booking System for browsing medical tests, booking appointments, managing payments, and downloading verified PDF lab reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
